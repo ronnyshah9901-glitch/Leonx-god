@@ -1,0 +1,4 @@
+cat << 'EOF' > Procfile
+worker: python anya_2.py
+EOF
+
